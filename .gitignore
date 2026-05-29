@@ -1,0 +1,5 @@
+storage/
+_mobile*.png
+_chrome_profile*/
+.DS_Store
+Thumbs.db
